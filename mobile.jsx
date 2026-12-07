@@ -481,10 +481,7 @@ function MobileTuner({
             <div className="m-settings-handle" />
             <div className="m-promo-head">
               <div className="m-promo-mark" />
-              <div>
-                <div className="m-promo-kicker">GEN RUBIT</div>
-                <div className="m-promo-title">GEN RUBIT APPS</div>
-              </div>
+              <div className="m-promo-title">GEN RUBIT APPS</div>
             </div>
             <a className="m-promo-feature"
                href="https://www.rustore.ru/catalog/app/ru.genrubit.vinyldoku"

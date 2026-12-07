@@ -811,7 +811,9 @@ body {
   color: rgba(255,186,90,0.58);
 }
 .m-promo-title {
-  margin-top: 2px;
+  flex: 1; min-width: 0; text-align: center;
+  word-spacing: 1px;
+  margin-top: 0;
   font-family: 'Courier New', monospace;
   font-size: 20px; letter-spacing: 0.12em; font-weight: 700;
   color: #ffba5a;

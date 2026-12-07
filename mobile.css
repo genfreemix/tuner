@@ -820,14 +820,20 @@ body {
 .theme-midnight .m-promo-title { color: #5fffaa; text-shadow: 0 0 10px rgba(95,255,170,0.35); }
 .theme-midnight .m-promo-kicker { color: rgba(95,255,170,0.55); }
 .m-promo-feature {
+  text-decoration: none;
+  cursor: pointer;
   min-height: 86px;
   border-radius: 8px;
   border: 1px solid rgba(255,186,90,0.18);
   background:
     radial-gradient(ellipse at 18% 12%, rgba(255,190,90,0.16) 0%, transparent 52%),
     linear-gradient(180deg, rgba(255,255,255,0.055), rgba(0,0,0,0.22));
-  display: flex; flex-direction: column; justify-content: center;
-  padding: 14px 16px;
+  display: flex; align-items: center; gap: 14px;
+  padding: 16px 14px;
+}
+.m-promo-feature:focus-visible {
+  outline: 2px solid #ffba5a;
+  outline-offset: 3px;
 }
 .m-promo-product {
   font-family: 'Times New Roman', Georgia, serif;
@@ -841,25 +847,25 @@ body {
   font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase;
   color: rgba(255,255,255,0.36);
 }
-.m-promo-grid {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+.m-promo-icon { width: 80px; height: 80px; object-fit: contain; flex-shrink: 0; transform: translateX(7px) scale(1.25); }
+.m-promo-details { flex: 1; min-width: 0; }
+.m-promo-details .m-promo-product,
+.m-promo-details .m-promo-copy { text-align: center; }
+.m-promo-description {
+  width: 100%;
+  text-align: center;
+  margin-top: 9px; font-size: 13px; line-height: 1.5;
+  color: rgba(255,255,255,0.72);
 }
-.m-promo-slot {
-  border-radius: 7px;
-  border: 1px solid rgba(255,255,255,0.1);
-  background: rgba(255,255,255,0.045);
-  padding: 10px 10px;
-  font-size: 9px; letter-spacing: 0.18em; font-weight: 700;
-  color: rgba(255,255,255,0.44);
+.m-promo-feature .m-promo-copy {
+  margin-top: 12px; font-size: 10px; letter-spacing: 0.08em; color: #ffba5a;
 }
-.m-promo-slot span {
-  display: block;
-  margin-bottom: 5px;
-  font-family: 'Courier New', monospace;
-  font-size: 13px; letter-spacing: 0.06em;
-  color: rgba(255,186,90,0.68);
+.theme-midnight .m-promo-feature .m-promo-copy { color: #5fffaa; }
+@media (max-width: 360px) {
+  .m-promo-icon { width: 64px; height: 64px; }
+  .m-promo-product { font-size: 26px; }
+  .m-promo-title { font-size: 17px; }
 }
-.theme-midnight .m-promo-slot span { color: rgba(95,255,170,0.68); }
 .m-settings-handle {
   width: 36px; height: 4px; border-radius: 2px;
   background: rgba(255,255,255,0.18);

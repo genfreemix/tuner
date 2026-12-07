@@ -483,23 +483,19 @@ function MobileTuner({
               <div className="m-promo-mark" />
               <div>
                 <div className="m-promo-kicker">GEN RUBIT</div>
-                <div className="m-promo-title">SIGNAL BAY</div>
+                <div className="m-promo-title">GEN RUBIT APPS</div>
               </div>
             </div>
-            <div className="m-promo-feature">
-              <div className="m-promo-product">GR NEXT</div>
-              <div className="m-promo-copy">coming soon</div>
-            </div>
-            <div className="m-promo-grid">
-              <div className="m-promo-slot">
-                <span>01</span>
-                AUDIO TOOLS
+            <a className="m-promo-feature"
+               href="https://www.rustore.ru/catalog/app/ru.genrubit.vinyldoku"
+               target="_blank" rel="noopener noreferrer">
+              <img className="m-promo-icon" src="assets/vinyldoku-icon-transparent.png" alt="" width="80" height="80" />
+              <div className="m-promo-details">
+                <div className="m-promo-product">Vinyl Doku</div>
+                <div className="m-promo-description">Решайте головоломки с блоками, открывайте обложки альбомов и узнавайте их истории.</div>
+                <div className="m-promo-copy">Открыть в RuStore ↗</div>
               </div>
-              <div className="m-promo-slot">
-                <span>02</span>
-                DESIGN LAB
-              </div>
-            </div>
+            </a>
             <button className="m-settings-close" onClick={() => setPromoOpen(false)}>CLOSE</button>
           </div>
         </div>
@@ -979,26 +975,13 @@ function TunerApp() {
               if (!lockRef.current.engaged) stableRef.current.smoothCents = measured;
               setInTune(true);
               setLockReady(true);
+              lockRef.current.holdUntil = Date.now() + 1500;
               lockRef.current.engaged = true;
             }
-          } else if (Math.abs(c) > 8) {
-            // Струну заметно увели (крутят колок) — отпускаем лок, чтобы стрелка
-            // снова следовала за высотой и можно было донастроить. Гистерезис в
-            // 3 кадра, чтобы одиночный шумовой выброс не сбивал зелёный.
-            lockRef.current.outCount += 1;
-            if (lockRef.current.outCount >= 3) {
-              setInTune(false);
-              setLockReady(false);
-              lockRef.current.engaged = false;
-              lockRef.current.outCount = 0;
-            }
-          } else {
-            // средняя зона (3–8¢) — счётчик выхода затухает, зелёный не мигает
-            lockRef.current.outCount = Math.max(0, lockRef.current.outCount - 1);
           }
-          // В локе стрелка/ридаут стоят на 0 (струна в строю). Вне лока —
-          // следуют за живым значением. Полный сброс — в ветке тишины выше:
-          // громкость упала ниже порога (заглушили) → мгновенно Idle.
+          // Пока струна звучит и держит строй — лок активен, стрелка и ридаут
+          // стоят ровно на 0. Сброс лока — в ветке тишины выше: как только
+          // громкость падает ниже порога (струну заглушили), мгновенно Idle.
           setCents(lockRef.current.engaged ? 0 : c);
           setReadingReady(true);
         }

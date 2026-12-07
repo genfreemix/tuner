@@ -746,19 +746,26 @@ function MobileTuner({
     className: "m-promo-kicker"
   }, "GEN RUBIT"), /*#__PURE__*/React.createElement("div", {
     className: "m-promo-title"
-  }, "SIGNAL BAY"))), /*#__PURE__*/React.createElement("div", {
-    className: "m-promo-feature"
+  }, "GEN RUBIT APPS"))), /*#__PURE__*/React.createElement("a", {
+    className: "m-promo-feature",
+    href: "https://www.rustore.ru/catalog/app/ru.genrubit.vinyldoku",
+    target: "_blank",
+    rel: "noopener noreferrer"
+  }, /*#__PURE__*/React.createElement("img", {
+    className: "m-promo-icon",
+    src: "assets/vinyldoku-icon-transparent.png",
+    alt: "",
+    width: "80",
+    height: "80"
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "m-promo-details"
   }, /*#__PURE__*/React.createElement("div", {
     className: "m-promo-product"
-  }, "GR NEXT"), /*#__PURE__*/React.createElement("div", {
+  }, "Vinyl Doku"), /*#__PURE__*/React.createElement("div", {
+    className: "m-promo-description"
+  }, "\u0420\u0435\u0448\u0430\u0439\u0442\u0435 \u0433\u043E\u043B\u043E\u0432\u043E\u043B\u043E\u043C\u043A\u0438 \u0441 \u0431\u043B\u043E\u043A\u0430\u043C\u0438, \u043E\u0442\u043A\u0440\u044B\u0432\u0430\u0439\u0442\u0435 \u043E\u0431\u043B\u043E\u0436\u043A\u0438 \u0430\u043B\u044C\u0431\u043E\u043C\u043E\u0432 \u0438 \u0443\u0437\u043D\u0430\u0432\u0430\u0439\u0442\u0435 \u0438\u0445 \u0438\u0441\u0442\u043E\u0440\u0438\u0438."), /*#__PURE__*/React.createElement("div", {
     className: "m-promo-copy"
-  }, "coming soon")), /*#__PURE__*/React.createElement("div", {
-    className: "m-promo-grid"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "m-promo-slot"
-  }, /*#__PURE__*/React.createElement("span", null, "01"), "AUDIO TOOLS"), /*#__PURE__*/React.createElement("div", {
-    className: "m-promo-slot"
-  }, /*#__PURE__*/React.createElement("span", null, "02"), "DESIGN LAB")), /*#__PURE__*/React.createElement("button", {
+  }, "\u041E\u0442\u043A\u0440\u044B\u0442\u044C \u0432 RuStore \u2197"))), /*#__PURE__*/React.createElement("button", {
     className: "m-settings-close",
     onClick: () => setPromoOpen(false)
   }, "CLOSE"))));

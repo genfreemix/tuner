@@ -857,6 +857,7 @@ body {
 .m-promo-icon {
   width: 80px; height: 80px; object-fit: contain; flex-shrink: 0;
   transform: translateX(7px) scale(1.375);
+  transform-origin: 49.81264% 49.44211%;
   animation: m-vinyl-spin 20s linear infinite;
 }
 @keyframes m-vinyl-spin {

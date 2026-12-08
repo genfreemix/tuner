@@ -751,7 +751,7 @@ function MobileTuner({
     rel: "noopener noreferrer"
   }, /*#__PURE__*/React.createElement("img", {
     className: "m-promo-icon",
-    src: "assets/vinyldoku-icon-transparent.png",
+    src: "assets/vinyldoku-icon-round.png",
     alt: "",
     width: "80",
     height: "80"

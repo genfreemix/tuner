@@ -13,7 +13,7 @@ const files = [
   'mobile.js',
   'manifest.json',
   'assets/gr-logo.png',
-  'assets/vinyldoku-icon-transparent.png',
+  'assets/vinyldoku-icon-round.png',
   'assets/icons/icon-192.png',
   'assets/icons/icon-512.png',
   'assets/icons/maskable-512.png',

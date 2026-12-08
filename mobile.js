@@ -744,7 +744,10 @@ function MobileTuner({
     className: "m-promo-mark"
   }), /*#__PURE__*/React.createElement("div", {
     className: "m-promo-title"
-  }, "GEN RUBIT APPS")), /*#__PURE__*/React.createElement("a", {
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "m-promo-waves",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("i", null), /*#__PURE__*/React.createElement("i", null), /*#__PURE__*/React.createElement("i", null)), "GEN RUBIT APPS")), /*#__PURE__*/React.createElement("a", {
     className: "m-promo-feature",
     href: "https://www.rustore.ru/catalog/app/ru.genrubit.vinyldoku",
     target: "_blank",

@@ -481,7 +481,8 @@ function MobileTuner({
             <div className="m-settings-handle" />
             <div className="m-promo-head">
               <div className="m-promo-mark" />
-              <div className="m-promo-title"><span className="m-promo-waves" aria-hidden="true"><i /><i /><i /></span>GEN RUBIT APPS</div>
+              <span className="m-promo-waves" aria-hidden="true"><i /><i /><i /></span>
+              <div className="m-promo-title">GEN RUBIT APPS</div>
             </div>
             <a className="m-promo-feature"
                href="https://www.rustore.ru/catalog/app/ru.genrubit.vinyldoku"

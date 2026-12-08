@@ -825,8 +825,10 @@ body {
   text-shadow: 0 0 10px rgba(255,180,80,0.38);
 }
 .m-promo-waves {
-  position: absolute; right: calc(100% + 8px); top: 50%;
-  width: clamp(20px, 6vw, 28px); height: 24px;
+  position: absolute; left: 40.15px;
+  right: calc(50% + 4.5ch + 4 * (0.12em + 0.5px) + 1px + 8px);
+  top: calc(50% + 1px); height: 24px;
+  font-family: 'Courier New', monospace; font-size: 20px; color: #ffba5a;
   transform: translateY(-50%); overflow: hidden; pointer-events: none;
 }
 .m-promo-waves i {
@@ -838,7 +840,7 @@ body {
 .m-promo-waves i:nth-child(3) { animation-delay: -1.6s; }
 @keyframes m-promo-wave {
   0% { transform: translateX(0) scaleY(0.65); opacity: 0; }
-  25% { opacity: 0.48; }
+  8% { opacity: 0.48; }
   65% { opacity: 0.32; }
   100% { transform: translateX(18px) scaleY(1.2); opacity: 0; }
 }
@@ -846,6 +848,7 @@ body {
   .m-promo-waves { display: none; }
   .m-promo-waves i { animation: none; }
 }
+.theme-midnight .m-promo-waves { color: #5fffaa; }
 .theme-midnight .m-promo-title { color: #5fffaa; text-shadow: 0 0 10px rgba(95,255,170,0.35); }
 .theme-midnight .m-promo-kicker { color: rgba(95,255,170,0.55); }
 .m-promo-feature {
@@ -906,6 +909,7 @@ body {
   .m-promo-icon { width: 64px; height: 64px; }
   .m-promo-product { font-size: 26px; }
   .m-promo-title { font-size: 17px; }
+  .m-promo-waves { font-size: 17px; }
 }
 .m-settings-handle {
   width: 36px; height: 4px; border-radius: 2px;

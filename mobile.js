@@ -752,13 +752,22 @@ function MobileTuner({
     href: "https://www.rustore.ru/catalog/app/ru.genrubit.vinyldoku",
     target: "_blank",
     rel: "noopener noreferrer"
-  }, /*#__PURE__*/React.createElement("img", {
+  }, /*#__PURE__*/React.createElement("span", {
     className: "m-promo-icon",
-    src: "assets/vinyldoku-icon-round.png",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("img", {
+    className: "m-promo-disc",
+    src: "assets/vd-disc.png",
     alt: "",
-    width: "80",
-    height: "80"
-  }), /*#__PURE__*/React.createElement("div", {
+    width: "1254",
+    height: "1254"
+  }), /*#__PURE__*/React.createElement("img", {
+    className: "m-promo-foreground",
+    src: "assets/vd-foreground.png",
+    alt: "",
+    width: "1254",
+    height: "1254"
+  })), /*#__PURE__*/React.createElement("div", {
     className: "m-promo-details"
   }, /*#__PURE__*/React.createElement("div", {
     className: "m-promo-product"

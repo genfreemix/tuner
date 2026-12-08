@@ -487,7 +487,10 @@ function MobileTuner({
             <a className="m-promo-feature"
                href="https://www.rustore.ru/catalog/app/ru.genrubit.vinyldoku"
                target="_blank" rel="noopener noreferrer">
-              <img className="m-promo-icon" src="assets/vinyldoku-icon-round.png" alt="" width="80" height="80" />
+              <span className="m-promo-icon" aria-hidden="true">
+                <img className="m-promo-disc" src="assets/vd-disc.png" alt="" width="1254" height="1254" />
+                <img className="m-promo-foreground" src="assets/vd-foreground.png" alt="" width="1254" height="1254" />
+              </span>
               <div className="m-promo-details">
                 <div className="m-promo-product">Vinyl Doku</div>
                 <div className="m-promo-description">Решайте головоломки с блоками, открывайте обложки альбомов и узнавайте их истории.</div>

@@ -854,7 +854,18 @@ body {
   font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase;
   color: rgba(255,255,255,0.36);
 }
-.m-promo-icon { width: 80px; height: 80px; object-fit: contain; flex-shrink: 0; transform: translateX(7px) scale(1.375); }
+.m-promo-icon {
+  width: 80px; height: 80px; object-fit: contain; flex-shrink: 0;
+  transform: translateX(7px) scale(1.375);
+  animation: m-vinyl-spin 20s linear infinite;
+}
+@keyframes m-vinyl-spin {
+  from { transform: translateX(7px) scale(1.375) rotate(0deg); }
+  to { transform: translateX(7px) scale(1.375) rotate(360deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .m-promo-icon { animation: none; }
+}
 .m-promo-details { flex: 1; min-width: 0; }
 .m-promo-details .m-promo-product,
 .m-promo-details .m-promo-copy { text-align: center; }
